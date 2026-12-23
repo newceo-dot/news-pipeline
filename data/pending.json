@@ -2253,5 +2253,60 @@
     "score": 8,
     "reason": "가계대출 금리 상승은 레버리지 투자자 및 자금 유동성에 직격탄을 주는 생활 밀착형 거시 뉴스임",
     "hook": "가계대출 금리 6%대 육박, 빚투 비상"
+  },
+  "7d4273c3476b": {
+    "id": "7d4273c3476b",
+    "title": "美 반도체지수 4.6% 급락…대중 수출 규제·엔비디아 신용등급 강등 - 뉴스1",
+    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB1cExDbTg4US1ZUGNmSGlTMlJ2cHprdXN4bHFkXzd0U1VITkFfNllaVGVlVTNYbUJ1WlJJUlZaTHB2ZXhxZ3ZrbHBVdk12TUhZcXpycmlaRWFRX3dJeE9sRzBUTVVNOUE?oc=5",
+    "source": "뉴스1",
+    "published": "Tue, 22 Dec 2026 21:21:13 GMT",
+    "collected_at": 1797993814,
+    "score": 9,
+    "reason": "미국의 대중 수출 규제 강화와 엔비디아 신용등급 강등으로 글로벌 증시 전반에 큰 충격 전달",
+    "hook": "엔비디아 강등? 美 반도체 4.6% 폭락"
+  },
+  "46feefb15205": {
+    "id": "46feefb15205",
+    "title": "비트코인 뉴욕거래 6.6% 급등…앤트로픽 '양자컴퓨터 위협' 대응 연구 공개 - 뉴스1",
+    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9QOHZJanpKQUk5YWZ2SVV6NUtqaFRVb0V6VzNaN0xmZVN6YVQxNi1qZ1VJcG41S0VoSEN0WVlpWGRESVB3b1NQRWhXVldpWTE1bFltYWs5WVlncGNfN3ZzamtpUGhDVDQ?oc=5",
+    "source": "뉴스1",
+    "published": "Tue, 22 Dec 2026 21:27:32 GMT",
+    "collected_at": 1797993814,
+    "score": 9,
+    "reason": "비트코인의 6%대 급등 및 기술적 호재로 가상자산 투자자들의 높은 관심 유발",
+    "hook": "비트코인 6.6% 급등! 무슨 일 터졌나"
+  },
+  "9a658af534e8": {
+    "id": "9a658af534e8",
+    "title": "‘국내 최저 보수’ 믿고 골랐더니…ETF투자비용, 실제론 60배 넘었다 - 매일경제 마켓",
+    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBZT09oTm9MRjVFMEY5ZG9ReW9NaDZFSDFvQ2FIZGtRaXRSVUhJeGJWUlFaNDk5cnZrTUpOSWwyVUFmUmdkdGVKcjNMb05oU1VFS3c?oc=5",
+    "source": "매일경제 마켓",
+    "published": "Tue, 22 Dec 2026 22:02:49 GMT",
+    "collected_at": 1797993816,
+    "score": 9,
+    "reason": "서학개미 및 국내 ETF 투자자들이 놓치기 쉬운 실제 수수료 괴리 이슈로 개인 투자 수익률 직결",
+    "hook": "최저 보수의 배신, ETF 실비용 60배?"
+  },
+  "64ffedd2b9e0": {
+    "id": "64ffedd2b9e0",
+    "title": "13일 연속 팔던 외인 \"K주식 줍줍\" 돌변...코스피 2% 반등 - 머니투데이",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9pbjVFRkZQYTFncnlKaHRBcXRfUmUwTjhaOW9sT19haDRrNWg5ekdJWE8yRmZmNmYza0I1bkt4TGhHRlVWdnlrLV9VOGdYLUsySnkyMkdaV3V6aFhsMG9OVjgtMTRRczZz0gFuQVVfeXFMUHZic3dKN0lzU3NsWk9QQnF0YzBzcFhSTUd2NlVKaWVnUEJfcWFrcnJoeHJpdENkWUpzc1ppY0pYR2ZfblNmMkFaQTdMcDlJdXVxLVJRR0NOdUl1OVgzU0pONUFGeHhhWjdMMHpPRUE?oc=5",
+    "source": "머니투데이",
+    "published": "Wed, 23 Dec 2026 00:42:31 GMT",
+    "collected_at": 1797993814,
+    "score": 8,
+    "reason": "장기간 이어지던 외국인 매도세의 순매수 전환과 국내 증시 반등 흐름 포착",
+    "hook": "13일 팔던 외인 돌변! 코스피 2% 반등"
+  },
+  "c17933f00787": {
+    "id": "c17933f00787",
+    "title": "한은 \"금리 0.75%p 인상 시 서울 아파트값 11.3% 하락 효과\" - 연합뉴스",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8zWG5RcEVBYWFaWkF2dTJOQXlrNlRyM2dHLUEtRWk0WUpjQWU4WThNX05BdFhpUHhWbndZNnpXZU5kZHhqVndOeVhSbVl4UGpkSmpKRXRjWUQyZDDSAWBBVV95cUxNTmhWckZJZTE0ZnlKRWc1R0kwVWh1a1FJTzBkeDA4Rk83XzlFSXNfV01VaFQ4SDBvWFY4T3JjR0VZUUYtN1VTMFdETi1SN0lyZGdHRVRkOEtLQUxRRzN4Ym8?oc=5",
+    "source": "연합뉴스",
+    "published": "Wed, 23 Dec 2026 02:00:05 GMT",
+    "collected_at": 1797993815,
+    "score": 8,
+    "reason": "기준금리 변동이 부동산 가격에 미치는 구체적 영향 수치를 제시하여 대다수 개인 관심 반영",
+    "hook": "금리 0.75%p 오르면 서울 집값 11%↓"
   }
 }
