@@ -2363,5 +2363,60 @@
     "score": 8,
     "reason": "서학개미 및 국내 증시 향방의 핵심 변수인 원/달러 환율에 대해 극단적으로 엇갈린 전망 제시",
     "hook": "환율 1270원 vs 1540원… 극과 극 전망"
+  },
+  "c8099db3bd62": {
+    "id": "c8099db3bd62",
+    "title": "미 PCE물가 3.8% 상승…내년 1월 금리 인상에 무게 - KBS 뉴스",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9mbDZua2R5aDVCU3VEbEJIdTluN2hMU1h6Wmx5ZGZveUpZTUg0NzMwTTcyYlg4UTVVUDJ1OEhDY09DanAya0pZLXpoRTRIUklSN1RLcExmS2JQWWM?oc=5",
+    "source": "KBS 뉴스",
+    "published": "Wed, 23 Dec 2026 21:27:00 GMT",
+    "collected_at": 1798105933,
+    "score": 10,
+    "reason": "미국 PCE 물가지수 급등으로 연준의 내년 1월 금리 인상 가능성이 커져 글로벌 증시 및 환율 전반에 직접 영향",
+    "hook": "미 물가 급등…내년 1월 금리 또 오르나"
+  },
+  "46ee8ded0ba2": {
+    "id": "46ee8ded0ba2",
+    "title": "트럼프, 반도체 규제법 거부권 시사…\"대규모 무역전쟁 초래할 것\" - 뉴스1",
+    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9WcWdkeEY5eDdxc0lyWHRrZV9pRjJGWmlEa0JKRWhOSTB2N1RWM09iSWdqSnlMYkRpVlVNX1hnZWs3Wmd0QzY2Sk5kS25qYVVKcFk2UWpZdEVQb090Tk9DYUhYb0RrdU0?oc=5",
+    "source": "뉴스1",
+    "published": "Wed, 23 Dec 2026 21:41:10 GMT",
+    "collected_at": 1798105931,
+    "score": 9,
+    "reason": "트럼프의 반도체 규제법 거부권 행사 시사와 무역전쟁 경고는 국내 반도체주 및 글로벌 증시 변동성을 크게 확대시킴",
+    "hook": "트럼프 반도체 규제 제동, 무역전쟁 경고"
+  },
+  "502f4eab9451": {
+    "id": "502f4eab9451",
+    "title": "AI 판 키우는 SK하이닉스…내년 AI·반도체 펀드에 13조 투자 - 머니투데이",
+    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9VTEw0ZHBmZlpIbk5vQVMwSEs2MW1ROWQ2OFA3RFVyWm1lYWNsaEdFV3JvWkxWWkZkOVk0UnB2ODhHQ0xtMkZUTWdlU0lHWm5CUHdjUFJEd0pmeTN0ZEdoR3pwU01UYmptUEpkatIBckFVX3lxTE91cFNJSW9QV05Xc1JReU9GcjMyNG5BUl9UVmhtUkdrV3J0a0NVUHI2TDhodzF2R0piVmdBTTh1RTZXTjltVU5fV1pINVFyR1hrRlUtZlpXZXhkcDR1YUE2aXJZYmR1N0xNTGZCUzFqRUtfQQ?oc=5",
+    "source": "머니투데이",
+    "published": "Thu, 24 Dec 2026 05:06:22 GMT",
+    "collected_at": 1798105931,
+    "score": 9,
+    "reason": "국내 반도체 대장주 SK하이닉스의 13조 원 대규모 AI 펀드 투자는 코스피 및 반도체 관련주 투자 심리에 강한 모멘텀 제공",
+    "hook": "SK하이닉스, AI 분야 13조 대형 투자"
+  },
+  "a1b4bebd196e": {
+    "id": "a1b4bebd196e",
+    "title": "비트코인 '4년 주기설' 내년 시험대…금리 인상·양자컴퓨터 우려에 수요 관건 - 연합인포맥스",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBOb0J2cVVsVHNLNjM2MWt4V0xvWlZ3bVVNSmpRY3U0c1hWWDRXT094SkZuWGZUdW1DN2I2aFhkYUdPQU1zYXpmTkY3cmdNZTlqbEFwS3pYZ1ZSeTZPUDlGS1lZRWZkVlk1VWZCYXl5REE?oc=5",
+    "source": "연합인포맥스",
+    "published": "Thu, 24 Dec 2026 01:51:50 GMT",
+    "collected_at": 1798105933,
+    "score": 8,
+    "reason": "금리 변수와 양자컴퓨터 이슈 속에 비트코인 4년 반감기 주기설 검증은 가상자산 개인투자자 관심도 최상위 이슈",
+    "hook": "비트코인 4년 주기설, 내년 시험대"
+  },
+  "ca3307abdeee": {
+    "id": "ca3307abdeee",
+    "title": "\"금리 0.75%p 오르면 서울 아파트값 11% 하락\" - MBC 뉴스",
+    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE90S2FiZkdLMnAycXBfa01mblZ3aF9JTDJPZWFSY04zTDRTUXlUV1dxOGZfR2xuUzNqOGtVN1F2V2FwY25YMl9PeDQ2eWhQZHNvSU5YZWlsMjRFdW9LQXVIdmxTNldZMHFha2o3eGVtTHlyWVdwV24wVTAwSdIBe0FVX3lxTE5LdzYycVlDbF9ybm5DcUJaS1U2WXdST3ZiY24zTlhyLWM0Ymc0MjlVOEFLNmNzR043WVpYODk1V19hNVN6c1ZNc21ud294NVV0Zk5CZklOUm1NWDZyMGNlcF9mMm1ueGJzeTl6Y0pTcERsMGkwaTJwX1lpVQ?oc=5",
+    "source": "MBC 뉴스",
+    "published": "Wed, 23 Dec 2026 21:47:05 GMT",
+    "collected_at": 1798105933,
+    "score": 8,
+    "reason": "한국은행의 금리 인상 시 부동산 가격 하락 파급 효과 분석은 서민 및 개인투자자의 자산 배분 전략에 직결됨",
+    "hook": "금리 0.75%p 뛰면 집값 11% 하락?"
   }
 }
